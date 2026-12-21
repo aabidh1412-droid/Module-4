@@ -1,0 +1,5 @@
+﻿This is a sample story file.
+The first line starts with T.
+Another line here.
+This line also starts with T.
+Last line does not start with T.
